@@ -1,0 +1,5 @@
+{
+  "name": "atrament-theme",
+  "owner": { "name": "marcinmorawski-debug" },
+  "plugins": [{ "name": "atrament", "source": "./" }]
+}
